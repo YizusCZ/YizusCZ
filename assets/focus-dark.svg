@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="126" viewBox="0 0 1200 126" role="img">
+
+
+  <g transform="translate(0.0, 0)">
+    <rect x="0.5" y="0.5" width="285.5" height="125" rx="14" fill="#11161f" stroke="#222b38" stroke-width="1"/>
+    <rect x="20" y="22" width="38" height="38" rx="10" fill="#151b26" stroke="#222b38" stroke-width="1"/>
+    <g transform="translate(27, 29)"><path d="M12 3l7 3v5c0 4.5-3 7.9-7 10-4-2.1-7-5.5-7-10V6l7-3z" fill="none" stroke="#38bdf8" stroke-width="1.75" stroke-linejoin="round"/><path d="M9.5 12l1.8 1.8 3.6-3.8" fill="none" stroke="#38bdf8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="20" y="84" fill="#eef2f6" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" letter-spacing="-0.01em">Cybersecurity &amp; Networks</text>
+    <text x="20" y="106" fill="#68768a" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.2">eBGP · IPsec · WireGuard · Pentest</text>
+  </g>
+
+  <g transform="translate(304.5, 0)">
+    <rect x="0.5" y="0.5" width="285.5" height="125" rx="14" fill="#11161f" stroke="#222b38" stroke-width="1"/>
+    <rect x="20" y="22" width="38" height="38" rx="10" fill="#151b26" stroke="#222b38" stroke-width="1"/>
+    <g transform="translate(27, 29)"><rect x="6.5" y="6.5" width="11" height="11" rx="2" fill="none" stroke="#818cf8" stroke-width="1.75"/><rect x="9.5" y="9.5" width="5" height="5" rx="0.8" fill="#818cf8" opacity="0.28"/><path d="M9.5 3.5v3M14.5 3.5v3M9.5 17.5v3M14.5 17.5v3M3.5 9.5h3M3.5 14.5h3M17.5 9.5h3M17.5 14.5h3" stroke="#818cf8" stroke-width="1.6" stroke-linecap="round"/></g>
+    <text x="20" y="84" fill="#eef2f6" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" letter-spacing="-0.01em">Systems &amp; Telemetry</text>
+    <text x="20" y="106" fill="#68768a" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.2">Rust · WebRTC · ROS 2 · Linux</text>
+  </g>
+
+  <g transform="translate(609.0, 0)">
+    <rect x="0.5" y="0.5" width="285.5" height="125" rx="14" fill="#11161f" stroke="#222b38" stroke-width="1"/>
+    <rect x="20" y="22" width="38" height="38" rx="10" fill="#151b26" stroke="#222b38" stroke-width="1"/>
+    <g transform="translate(27, 29)"><path d="M4 12h2l2.2-6 3.1 12 2.9-9 2 3H20" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="20" y="84" fill="#eef2f6" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" letter-spacing="-0.01em">Mobile &amp; Audio DSP</text>
+    <text x="20" y="106" fill="#68768a" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.2">React Native · Kotlin · Expo · Skia</text>
+  </g>
+
+  <g transform="translate(913.5, 0)">
+    <rect x="0.5" y="0.5" width="285.5" height="125" rx="14" fill="#11161f" stroke="#222b38" stroke-width="1"/>
+    <rect x="20" y="22" width="38" height="38" rx="10" fill="#151b26" stroke="#222b38" stroke-width="1"/>
+    <g transform="translate(27, 29)"><circle cx="7" cy="7" r="2.2" fill="none" stroke="#38bdf8" stroke-width="1.7"/><circle cx="17" cy="7" r="2.2" fill="none" stroke="#38bdf8" stroke-width="1.7"/><circle cx="12" cy="17" r="2.2" fill="none" stroke="#38bdf8" stroke-width="1.7"/><path d="M8.8 8.3L10.9 15M15.2 8.3L13.1 15M9.2 7h5.6" stroke="#38bdf8" stroke-width="1.5" opacity="0.8"/></g>
+    <text x="20" y="84" fill="#eef2f6" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" letter-spacing="-0.01em">Applied ML &amp; Full-Stack</text>
+    <text x="20" y="106" fill="#68768a" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.2">Keras · YOLO11 · TS · Node · SQL</text>
+  </g>
+</svg>

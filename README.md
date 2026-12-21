@@ -1,91 +1,154 @@
 <div align="center">
 
-<!-- Header Section -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:87CEEB,100:00BFFF&height=200&section=header&text=Yizus%20Rafael&fontSize=50&fontColor=fff&animation=fadeIn&fontAlignY=38" width="100%"/>
+<!-- Hero Banner (auto-adapts to GitHub Dark & Light mode) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+  <img alt="Yizus Rafael — Systems, Security, AI & Full-Stack" src="./assets/hero-dark.svg" width="100%">
+</picture>
+
+<br/>
+<br/>
+
+<!-- Core Focus Strip -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/focus-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/focus-light.svg">
+  <img alt="Core focus areas: Cybersecurity & Networks, Systems & Telemetry, Mobile & Audio DSP, Applied ML & Full-Stack" src="./assets/focus-dark.svg" width="100%">
+</picture>
+
 </div>
 
 <br/>
-  
-## ✨ About Me
-➼ 🗯️ Pronouns: He/him
 
-➼ 💘 Passions: Learning new things, backend and the thirst for knowledge
-
-➼ 💭 Philosophy: Love/Hate relationship with code and life :3
-
-➼ 🙀 Funfact: There was supposed to be something funny here but I missed it...
+### Featured Projects
 
 <div align="center">
-<img src="https://i.pinimg.com/originals/ca/96/65/ca9665351ca4be04f1831cc632d486b2.gif" alt="Coding Animation" width="400" height="300" />
+
+<a href="https://github.com/YizusCZ/QuartzPlayer">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-quartzplayer-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/proj-quartzplayer-light.svg">
+    <img alt="QuartzPlayer" src="./assets/proj-quartzplayer-dark.svg" width="49%">
+  </picture>
+</a>
+<a href="https://github.com/YizusCZ/ROS2-Telemetry-Bridge">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-ros2-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/proj-ros2-light.svg">
+    <img alt="ROS2-Telemetry-Bridge" src="./assets/proj-ros2-dark.svg" width="49%">
+  </picture>
+</a>
+
+<br/>
+
+<a href="https://github.com/YizusCZ/LLA-Detection-CNN">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-lla-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/proj-lla-light.svg">
+    <img alt="LLA-Detection-CNN" src="./assets/proj-lla-dark.svg" width="49%">
+  </picture>
+</a>
+<a href="https://github.com/YizusCZ/RCI-CelayaInnova-Hackathon">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-celaya-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/proj-celaya-light.svg">
+    <img alt="Celaya Reporta" src="./assets/proj-celaya-dark.svg" width="49%">
+  </picture>
+</a>
+
+<br/>
+
+<a href="https://github.com/YizusCZ/SabanaTech-Infra-Network">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-sabanatech-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/proj-sabanatech-light.svg">
+    <img alt="SabanaTech-Infra-Network" src="./assets/proj-sabanatech-dark.svg" width="49%">
+  </picture>
+</a>
+<a href="https://github.com/YizusCZ/BeeHub">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-beehub-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/proj-beehub-light.svg">
+    <img alt="BeeHub (App UG)" src="./assets/proj-beehub-dark.svg" width="49%">
+  </picture>
+</a>
+
+</div>
+
+<details>
+<summary><b>More projects &amp; experiments</b></summary>
+
+<br/>
+
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| [**QuartzBot**](https://github.com/YizusCZ/QuartzBot) | Discord music bot synced in real time with QuartzPlayer rooms &amp; mini-games | `TypeScript` · `Node.js` · `Supabase` |
+| [**VectorStrike**](https://github.com/YizusCZ/VectorStrike) | Automated pentesting and security testing software | `Security` · `Automation` |
+| [**PulseChat**](https://github.com/YizusCZ/PulseChat) | Retro group chat web app with AJAX polling, JWT auth &amp; live radio visualizer | `JavaScript` · `PHP` · `CSS` |
+| [**RosesMarket POS**](https://github.com/YizusCZ/Sistema-De-Ventas_RosesMarket) | Sales &amp; inventory management system with SQL Server backend | `PHP` · `Astro` · `SQL Server` |
+| [**BzzCode**](https://github.com/YizusCZ/BzzCode) | Scratch GUI fork collecting gameplay telemetry for educational research | `JavaScript` · `TypeScript` |
+| [**Iris-Bot**](https://github.com/YizusCZ/Iris-Bot) | Experimental Discord bot built with nextcord | `Python` |
+| [**Ajedrez_POO**](https://github.com/YizusCZ/Ajedrez_POO) | Chess game with a graphical interface built for OOP | `Java` |
+
+</details>
+
+<br/>
+
+### Tech Stack
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
+  <img alt="Tech Stack — Languages, Mobile & Frontend, Backend Data & AI, Security Networks & Ops" src="./assets/stack-dark.svg" width="100%">
+</picture>
+
 </div>
 
 <br/>
 
-
-
-## 💻 Tech Stack
+### Activity &amp; Metrics
 
 <div align="center">
 
-#### Languages
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YizusCZ/YizusCZ/output/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YizusCZ/YizusCZ/output/stats-light.svg">
+  <img alt="GitHub Language Breakdown and Snapshot" src="https://raw.githubusercontent.com/YizusCZ/YizusCZ/output/stats-dark.svg" width="100%">
+</picture>
 
-#### Frontend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-
-#### Backend & Databases
-![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![NPM](https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white)
-![Nodemon](https://img.shields.io/badge/Nodemon-76D04B?style=for-the-badge&logo=nodemon&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-
-
-#### Platforms and tools
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) 
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) 
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) 
-![Krita](https://img.shields.io/badge/Krita-203759?style=for-the-badge&logo=krita&logoColor=EEF37B)
-</div>
-
+<br/>
 <br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YizusCZ/YizusCZ/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YizusCZ/YizusCZ/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/YizusCZ/YizusCZ/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/YizusCZ/YizusCZ/output/pacman-contribution-graph-dark.svg" width="100%">
 </picture>
 
-<div align="center">
-
-### 💭 *"Anything that can go wrong will go wrong"* – Murphy's Law
-
 </div>
+
 <br/>
 
-## 🎯 Profile Views
-
-![](https://komarev.com/ghpvc/?username=YizusCZ&color=blueviolet&style=for-the-badge)
-
----
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=120&section=footer" width="100%"/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
+  <img alt="Murphy's Law — YizusCZ" src="./assets/footer-dark.svg" width="100%">
+</picture>
+
+<br/>
+<br/>
+
+<a href="https://github.com/YizusCZ">
+  <img alt="GitHub Profile" src="https://img.shields.io/badge/GitHub-YizusCZ-11161f?style=flat-square&logo=github&logoColor=eef2f6" />
+</a>
+<a href="https://celaya-reporta.vercel.app/?demo=1">
+  <img alt="Latest Demo: Celaya Reporta" src="https://img.shields.io/badge/Live_Demo-Celaya_Reporta-0284c7?style=flat-square&logo=vercel&logoColor=white" />
+</a>
+<img alt="Profile Views" src="https://komarev.com/ghpvc/?username=YizusCZ&label=PROFILE+VIEWS&color=4f46e5&labelColor=11161f&style=flat-square" />
 
 </div>
