@@ -1,91 +1,66 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/typing-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/typing-light.svg">
+  <img alt="Hi there, I'm Yizus (Jesus)" src="./assets/typing-dark.svg" width="100%">
+</picture>
 
-<!-- Header Section -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:87CEEB,100:00BFFF&height=200&section=header&text=Yizus%20Rafael&fontSize=50&fontColor=fff&animation=fadeIn&fontAlignY=38" width="100%"/>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YizusCZ/YizusCZ/output/card-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YizusCZ/YizusCZ/output/card-light.svg">
+  <img alt="fastfetch-style summary: CachyOS with Hyprland, fish and kitty; I write Rust, TypeScript, Python, Kotlin and C++; focused on security, networks, systems, audio and ML; currently building QuartzPlayer" src="https://raw.githubusercontent.com/YizusCZ/YizusCZ/output/card-dark.svg" width="100%">
+</picture>
 
-<br/>
-  
-## ✨ About Me
-➼ 🗯️ Pronouns: He/him
+### ~/projects
 
-➼ 💘 Passions: Learning new things, backend and the thirst for knowledge
+- [**QuartzPlayer**](https://github.com/YizusCZ/QuartzPlayer): Hi-Res music player for Android with a native DSP chain and on-device stem separation in Rust.
+- [**ROS2 Telemetry Bridge**](https://github.com/YizusCZ/ROS2-Telemetry-Bridge): forwards ROS 2 CDR over WebRTC DataChannels, so packet loss never stalls sensor data.
+- [**LLA Detection CNN**](https://github.com/YizusCZ/LLA-Detection-CNN): leukemia triage on blood smears with a five-network ensemble and Grad-CAM (AUC 0.937).
+- [**Celaya Reporta**](https://github.com/YizusCZ/RCI-CelayaInnova-Hackathon): hackathon PWA where an LLM classifies citizen reports and routes them to the city. [Live demo](https://celaya-reporta.vercel.app/?demo=1).
+- [**SabanaTech Network**](https://github.com/YizusCZ/SabanaTech-Infra-Network): dual-stack corporate network in GNS3 with pfSense, eBGP, IPsec and WireGuard.
+- [**BeeHub**](https://github.com/YizusCZ/BeeHub): companion app for Universidad de Guanajuato students.
 
-➼ 💭 Philosophy: Love/Hate relationship with code and life :3
-
-➼ 🙀 Funfact: There was supposed to be something funny here but I missed it...
-
-<div align="center">
-<img src="https://i.pinimg.com/originals/ca/96/65/ca9665351ca4be04f1831cc632d486b2.gif" alt="Coding Animation" width="400" height="300" />
-</div>
-
-<br/>
-
-
-
-## 💻 Tech Stack
-
-<div align="center">
-
-#### Languages
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-
-#### Frontend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-
-#### Backend & Databases
-![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![NPM](https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white)
-![Nodemon](https://img.shields.io/badge/Nodemon-76D04B?style=for-the-badge&logo=nodemon&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-
-
-#### Platforms and tools
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) 
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) 
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) 
-![Krita](https://img.shields.io/badge/Krita-203759?style=for-the-badge&logo=krita&logoColor=EEF37B)
-</div>
+<details>
+<summary><b>more projects</b></summary>
 
 <br/>
+
+<p align="center">
+  <img src="./assets/media/projects.gif" alt="" width="220">
+</p>
+
+- [**QuartzBot**](https://github.com/YizusCZ/QuartzBot): Discord music bot synced with QuartzPlayer rooms, plus mini-games.
+- [**VectorStrike**](https://github.com/YizusCZ/VectorStrike): automated pentesting and security testing.
+- [**PulseChat**](https://github.com/YizusCZ/PulseChat): retro group chat with AJAX polling and a live radio visualizer.
+- [**RosesMarket POS**](https://github.com/YizusCZ/Sistema-De-Ventas_RosesMarket): sales and inventory system on SQL Server.
+- [**BzzCode**](https://github.com/YizusCZ/BzzCode): Scratch fork that records gameplay telemetry for education research.
+- [**Iris-Bot**](https://github.com/YizusCZ/Iris-Bot): Discord bot I wrote to learn nextcord.
+- [**Ajedrez_POO**](https://github.com/YizusCZ/Ajedrez_POO): chess with a desktop GUI, built for an OOP course.
+
+</details>
+
+### ~/stack
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/icons/languages-light.svg"><img alt="Rust, TypeScript, Python, Kotlin, JavaScript, PHP, C, C++, C#, Java, Bash" src="./assets/icons/languages-dark.svg" height="38"></picture><br/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/frontend-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/icons/frontend-light.svg"><img alt="React and React Native, Android Studio, HTML, CSS, Tailwind CSS, Astro, Vite, Bootstrap" src="./assets/icons/frontend-dark.svg" height="38"></picture><br/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/backend-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/icons/backend-light.svg"><img alt="Node.js, Express, Supabase, PostgreSQL, MySQL, SQLite, TensorFlow" src="./assets/icons/backend-dark.svg" height="38"></picture><br/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/ops-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/icons/ops-light.svg"><img alt="Linux, Arch Linux, Docker, Nginx, Git, GitHub, GitHub Actions, Vercel" src="./assets/icons/ops-dark.svg" height="38"></picture>
+
+### ~/activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YizusCZ/YizusCZ/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YizusCZ/YizusCZ/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/YizusCZ/YizusCZ/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man eating the contribution graph" src="https://raw.githubusercontent.com/YizusCZ/YizusCZ/output/pacman-contribution-graph-dark.svg" width="100%">
 </picture>
 
-<div align="center">
-
-### 💭 *"Anything that can go wrong will go wrong"* – Murphy's Law
-
-</div>
 <br/>
 
-## 🎯 Profile Views
-
-![](https://komarev.com/ghpvc/?username=YizusCZ&color=blueviolet&style=for-the-badge)
-
----
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=120&section=footer" width="100%"/>
+
+<img src="./assets/media/murphy.gif" alt="" width="100">
+
+<sub><i>Anything that can go wrong will go wrong.</i> (Murphy's Law)</sub>
+
+<img alt="Profile views" src="https://komarev.com/ghpvc/?username=YizusCZ&label=views&color=3b7424&style=flat-square">
 
 </div>
